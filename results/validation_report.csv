@@ -1,0 +1,23 @@
+category,check,violations
+Schema,courses: expected columns,0
+Schema,assessments: expected columns,0
+Schema,vle: expected columns,0
+Schema,studentInfo: expected columns,0
+Schema,studentRegistration: expected columns,0
+Schema,studentAssessment: expected columns,0
+Schema,studentVle: expected columns,0
+Uniqueness,studentInfo key,0
+Uniqueness,studentRegistration key,0
+Uniqueness,canonical event key,0
+Referential,studentVle -> studentInfo,0
+Referential,studentAssessment -> assessments,0
+Referential,studentRegistration -> studentInfo,0
+Value domain,click counts >= 1,0
+Value domain,event date <= module length,0
+Value domain,"assessment score in [0,100]",0
+Value domain,final_result categories,0
+Value domain,"cohort registration date known, <= 28",0
+Temporal,W1 active days <= 7,0
+Temporal,W2 active days <= 7,0
+Temporal,W3 active days <= 7,0
+Temporal,W4 active days <= 8,0
